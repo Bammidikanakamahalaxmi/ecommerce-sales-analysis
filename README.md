@@ -1,6 +1,4 @@
-# ecommerce-sales-analysis
-Exploratory Data Analysis on E-Commerce Sales data using Python to find top products and revenue trends.
-# E-Commerce Sales & Customer Analysis
+
 
 ## Project Overview
 This project focuses on analyzing an e-commerce sales dataset using Python (Pandas) to uncover key business insights, top-performing products, and city-wise revenue trends.
